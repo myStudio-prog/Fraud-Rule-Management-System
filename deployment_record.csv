@@ -1,0 +1,2 @@
+Rule ID,Rule Name,Version,Threshold,Transaction Types,Previous Status,Current Status,Deployment Type,Approval
+FR-001,HIGH_VALUE_TRANSFER_CASHOUT,1.0,1500000,"TRANSFER, CASH_OUT",BACKTESTED,ACTIVE,SIMULATED,APPROVED

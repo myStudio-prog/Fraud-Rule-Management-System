@@ -1,0 +1,11 @@
+{
+    "rule_id": "FR-001",
+    "rule_name": "HIGH_VALUE_TRANSFER_CASHOUT",
+    "threshold": 1500000,
+    "transaction_types": [
+        "TRANSFER",
+        "CASH_OUT"
+    ],
+    "status": "ACTIVE",
+    "version": "1.0"
+}
