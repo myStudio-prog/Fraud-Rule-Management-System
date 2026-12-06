@@ -16,7 +16,7 @@ st.set_page_config(
 )
 
 BASE_DIR = Path(__file__).parent
-DATA_DIR = BASE_DIR / "fraud_dashboard_data"
+DATA_DIR = BASE_DIR
 
 # --------------------------------------------------
 # LOAD PROJECT DATA
