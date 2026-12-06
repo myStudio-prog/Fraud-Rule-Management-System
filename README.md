@@ -17,6 +17,12 @@ It uses the PaySim synthetic financial transaction dataset and provides an inter
 **Live Dashboard:**  
 https://fraud-rule-management-system-kksinaqnfhpn4euax29dke.streamlit.app/
 
+## Project Notebook
+
+The complete Python implementation, including dataset analysis, fraud rule development, backtesting, threshold optimization, and performance evaluation, is available here:
+
+📓 [Fraud Rule Development & Deployment – Jupyter Notebook](https://github.com/myStudio-prog/Fraud-Rule-Management-System/blob/main/Fraud_Rule_Development_%26_Deployment.ipynb)
+
 ## 🎯 Project Objectives
 
 - Analyze transaction data to identify suspicious patterns.
